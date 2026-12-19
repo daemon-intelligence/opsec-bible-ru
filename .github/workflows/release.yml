@@ -1,0 +1,47 @@
+# Выпускает офлайн-архив site-ru.zip в Releases, когда меняется сайт site-ru/.
+# Тег релиза — отпечаток содержимого site-ru/: если сайт не менялся, новый релиз не создаётся.
+# Вручную: Actions → Release → Run workflow.
+name: Release
+
+on:
+  push:
+    branches: [main]
+    paths: ["site-ru/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write # создание релиза
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Release site-ru.zip (only when the site changed)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag="snapshot-$(git rev-parse HEAD:site-ru | cut -c1-12)"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "Release $tag already exists: the site has not changed, nothing to release."
+            exit 0
+          fi
+          zip -qr -X site-ru.zip site-ru
+          sum=$(sha256sum site-ru.zip | cut -d' ' -f1)
+          today=$(date -u +%Y-%m-%d)
+          {
+            echo "Офлайн-версия неофициального русского перевода The OPSEC Bible (оригинал — nihilist и участники проекта, CC0)."
+            echo
+            echo "Скачайте site-ru.zip, распакуйте и откройте site-ru/index.html в браузере — всё работает без интернета, включая поиск."
+            echo
+            echo "SHA-256 (site-ru.zip): $sum"
+          } > release-notes.md
+          gh release create "$tag" site-ru.zip --target "$GITHUB_SHA" \
+            --title "Русский перевод — $today" --notes-file release-notes.md --latest
+          echo "Released $tag (SHA-256 $sum)"
