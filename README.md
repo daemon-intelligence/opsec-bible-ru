@@ -16,7 +16,7 @@
 | Сайт оригинала (Tor) | `http://opbible7nans45sg33cbyeiwqmlp5fu7lklu6jd6f3mivrjeqadco5yd.onion/` |
 | Исходники оригинала (Forgejo, Tor) | `http://gdatura24gtdy23lxd7ht3xzx6mi7mdlkabpvuefhrjn4t5jduviw5ad.onion/Nowhere/the-opsec-bible` |
 | Клирнет-адрес, указанный в оригинале | `bible.beginnerprivacy.com` — на ноябрь 2026 года по HTTPS не открывается |
-| Версия, по которой сделан перевод | onion-сайт оригинала, сборка от 10 ноября 2026 года (сверено 17 ноября 2026 года) |
+| Обновление перевода | вслед за изменениями оригинала; дата последнего обновления — в подвале сайта и в [Releases](https://github.com/daemon-intelligence/opsec-bible-ru/releases/latest) |
 | Лицензия оригинала | [CC0 1.0 — No Rights Reserved](https://creativecommons.org/publicdomain/zero/1.0/) |
 
 Авторство указано и на самом сайте: на главной странице и в подвале каждой страницы. Внизу каждой
@@ -47,9 +47,8 @@
 ### Онлайн
 
 - GitHub Pages: <https://daemon-intelligence.github.io/opsec-bible-ru/>
-- Codeberg Pages: <https://daemon-intelligence.codeberg.page/opsec-bible-ru/>
 
-Файлы на странице репозитория показываются как исходный HTML — читать удобно по ссылкам выше.
+Файлы на странице репозитория показываются как исходный HTML — читать удобно по ссылке выше.
 Оригинал на английском — в отдельном репозитории-зеркале
 [daemon-intelligence/opsec-bible-en](https://github.com/daemon-intelligence/opsec-bible-en)
 (сайт: <https://daemon-intelligence.github.io/opsec-bible-en/>).
@@ -90,8 +89,8 @@ Unofficial Russian translation of **The OPSEC Bible**, made by
 **[DAEMON Intelligence](https://daemon-intelligence.com/)**.
 The original is by **nihilist** and contributors
 (original site in Tor: `http://opbible7nans45sg33cbyeiwqmlp5fu7lklu6jd6f3mivrjeqadco5yd.onion/`,
-released under CC0 1.0). Translated from the onion site build of 10 November 2026;
-the URL structure mirrors the onion site.
+released under CC0 1.0). The translation follows changes to the original; the date of the last
+update is shown in the site footer and in Releases. The URL structure mirrors the onion site.
 Not affiliated with the original authors; in case of discrepancies the English version prevails.
 Open `site-ru/index.html` to read it offline. The Hacking section is fully translated (prose only;
 commands and terminal output are left as-is). Two OPSEC articles are not reproduced (a notice links to the original in Tor).
