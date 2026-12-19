@@ -1,0 +1,170 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.2.2 Chrome/134.0.6998.178 Electron/35.1.2 Safari/537.36">
+  <diagram name="Page-1" id="CLEqJCBp6Rs9a-j2d0zD">
+    <mxGraphModel dx="1477" dy="618" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c65eun8Wr9JGDa8dXbud-7" edge="1" parent="1" source="c65eun8Wr9JGDa8dXbud-1" style="rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;curved=1;fillColor=#e51400;strokeColor=#B20000;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="c65eun8Wr9JGDa8dXbud-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-20" edge="1" parent="1" source="c65eun8Wr9JGDa8dXbud-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;curved=1;fillColor=#60a917;strokeColor=#2D7600;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="c65eun8Wr9JGDa8dXbud-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;" value="&lt;u&gt;Thought / Idea / Justification:&lt;/u&gt;&lt;div&gt;&quot;Just one more time&quot;&lt;br&gt;&quot;One last time&quot;&lt;br&gt;&quot;Today i need it, i deserve it&quot;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="198" x="74" y="649" as="geometry" />
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-8" edge="1" parent="1" source="c65eun8Wr9JGDa8dXbud-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;curved=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;fillColor=#e51400;strokeColor=#B20000;" target="c65eun8Wr9JGDa8dXbud-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-21" edge="1" parent="1" source="c65eun8Wr9JGDa8dXbud-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;fillColor=#60a917;strokeColor=#2D7600;" target="c65eun8Wr9JGDa8dXbud-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fa6800;fontColor=#000000;strokeColor=#C73500;" value="&lt;u&gt;The Ritual begins:&lt;/u&gt;&lt;br&gt;you get ready to indulge,&lt;br&gt;you&#39;re about to give in&lt;br&gt;(the idea itself spikes dopamine)" vertex="1">
+          <mxGeometry height="66" width="216" x="237" y="743" as="geometry" />
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e51400;fontColor=#ffffff;strokeColor=#B20000;" value="&lt;u&gt;Indulgence:&lt;/u&gt;&lt;br&gt;You start to indulge,&lt;br&gt;(spiking dopamine)" vertex="1">
+          <mxGeometry height="56" width="170" x="95" y="861" as="geometry" />
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-11" edge="1" parent="1" source="c65eun8Wr9JGDa8dXbud-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;curved=1;fillColor=#e51400;strokeColor=#B20000;" target="c65eun8Wr9JGDa8dXbud-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-19" edge="1" parent="1" source="c65eun8Wr9JGDa8dXbud-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;curved=1;fillColor=#60a917;strokeColor=#2D7600;" target="c65eun8Wr9JGDa8dXbud-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#a20025;fontColor=#ffffff;strokeColor=#6F0000;" value="&lt;u&gt;Withdrawals:&lt;/u&gt;&lt;br&gt;You feel bad after some time, (shame, pain, depression, etc)" vertex="1">
+          <mxGeometry height="64" width="170" x="-86" y="743" as="geometry" />
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-10" edge="1" parent="1" source="c65eun8Wr9JGDa8dXbud-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.486;entryY=1.005;entryDx=0;entryDy=0;entryPerimeter=0;curved=1;fillColor=#e51400;strokeColor=#B20000;" target="c65eun8Wr9JGDa8dXbud-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;" value="&lt;u&gt;Opus Nihil:&lt;/u&gt;&lt;br&gt;&quot;No matter what happens,&lt;br&gt;I want/need nothing&quot;" vertex="1">
+          <mxGeometry height="54" width="144" x="273" y="561" as="geometry" />
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;" value="&lt;u&gt;Opus Nihil:&lt;/u&gt;&lt;br&gt;&quot;No matter what happens,&lt;br&gt;I want/need nothing&quot;" vertex="1">
+          <mxGeometry height="54" width="144" x="-201" y="652" as="geometry" />
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;" value="&lt;u&gt;Opus Nihil:&lt;/u&gt;&lt;br&gt;&quot;No matter what happens,&lt;br&gt;I want/need nothing&quot;" vertex="1">
+          <mxGeometry height="54" width="144" x="396" y="862" as="geometry" />
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-22" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="&lt;u&gt;Opus Nihil:&lt;/u&gt;&lt;br&gt;Unwinding Addictions" vertex="1">
+          <mxGeometry height="41" width="148" x="-205" y="479" as="geometry" />
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-23" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="The Addiction&lt;br&gt;Cycle" vertex="1">
+          <mxGeometry height="41" width="100" x="111" y="755.5" as="geometry" />
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-24" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="&lt;font style=&quot;color: rgb(0, 204, 0);&quot;&gt;1) This is the best way at eradicating addictions:&amp;nbsp;&lt;br&gt;the idea appears, and you immediately silence it.&lt;br&gt;Whenever it appears, you remind yourself that&lt;br&gt;you don&#39;t want, nor need any of it.&lt;br&gt;&lt;br&gt;You need to reject the very &lt;br&gt;IDEA of indulging in pleasure!&lt;/font&gt;" vertex="1">
+          <mxGeometry height="113" width="316" x="187" y="452.5" as="geometry" />
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-25" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="&lt;font style=&quot;color: rgb(0, 204, 0);&quot;&gt;2) Sometimes you can&#39;t stop yourself that easily,&lt;br&gt;but when you&#39;re about to indulge you usually notice&amp;nbsp;&lt;br&gt;that it&#39;s about to happen, therefore you can stop yourself&lt;br&gt;there aswell&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="363" x="286.5" y="913" as="geometry" />
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-26" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="&lt;font style=&quot;color: rgb(204, 0, 0);&quot;&gt;Here you didn&#39;t stop yourself on time,&lt;br&gt;you can&#39;t stop yourself mid-indulgence,&lt;br&gt;therefore you&#39;ll have to try again next time.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="55" width="281" x="-189" y="889" as="geometry" />
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-27" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="&lt;font color=&quot;#00cc00&quot;&gt;3) When you are feeling the withdrawals,&amp;nbsp;&lt;br&gt;make sure that you associate the&amp;nbsp;&lt;br&gt;target of indulgence with the pain,&lt;br&gt;and all of the negativity you go through.&lt;br&gt;Make sure that it becomes a reason to quit&lt;/font&gt;" vertex="1">
+          <mxGeometry height="84" width="276" x="-267" y="564" as="geometry" />
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-32" edge="1" parent="1" source="c65eun8Wr9JGDa8dXbud-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="875" y="813.5555555555555" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e3c800;fontColor=#000000;strokeColor=#B09500;" value="Task A&lt;br&gt;(energetic)" vertex="1">
+          <mxGeometry height="44" width="96" x="827" y="867" as="geometry" />
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-33" edge="1" parent="1" source="c65eun8Wr9JGDa8dXbud-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="875" y="708" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;" value="Task B&lt;br&gt;(in the flow)" vertex="1">
+          <mxGeometry height="44" width="96" x="827" y="769" as="geometry" />
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-34" edge="1" parent="1" source="c65eun8Wr9JGDa8dXbud-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="875" y="601.0555555555555" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-30" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fa6800;fontColor=#000000;strokeColor=#C73500;" value="Task C&lt;br&gt;(getting tired)" vertex="1">
+          <mxGeometry height="44" width="96" x="827" y="662" as="geometry" />
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-44" edge="1" parent="1" source="c65eun8Wr9JGDa8dXbud-31" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fillColor=#a20025;strokeColor=#6F0000;" target="c65eun8Wr9JGDa8dXbud-37">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="875" y="520" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e51400;fontColor=#ffffff;strokeColor=#B20000;" value="Task D&lt;br&gt;(getting exhausted)" vertex="1">
+          <mxGeometry height="44" width="96" x="827" y="554" as="geometry" />
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-46" edge="1" parent="1" source="c65eun8Wr9JGDa8dXbud-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fillColor=#60a917;strokeColor=#2D7600;" target="c65eun8Wr9JGDa8dXbud-45">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1069" y="520" />
+              <mxPoint x="1069" y="493" />
+              <mxPoint x="1069" y="493" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-45" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#008a00;fontColor=#ffffff;strokeColor=#005700;" value="&lt;u&gt;Opus Nihil:&lt;/u&gt;&lt;br&gt;&quot;No matter what happens,&lt;br&gt;I want/need nothing&quot;" vertex="1">
+          <mxGeometry height="54" width="144" x="996.5" y="419" as="geometry" />
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-47" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e3c800;fontColor=#000000;strokeColor=#B09500;" value="Task E&lt;br&gt;(energetic again)" vertex="1">
+          <mxGeometry height="44" width="96" x="827" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-48" edge="1" parent="1" source="c65eun8Wr9JGDa8dXbud-45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.488;entryY=0.98;entryDx=0;entryDy=0;entryPerimeter=0;fillColor=#60a917;strokeColor=#2D7600;" target="c65eun8Wr9JGDa8dXbud-47">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-49" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="(begin mental reset&lt;br&gt;short ~5 min &lt;br&gt;meditation,&lt;br&gt;to recover)" vertex="1">
+          <mxGeometry height="70" width="136" x="875" y="378" as="geometry" />
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-50" connectable="0" parent="1" style="group;perimeterSpacing=9;strokeWidth=14;fillColor=light-dark(#A20025,#FF0000);strokeColor=#6F0000;fontColor=#ffffff;" value="" vertex="1">
+          <mxGeometry height="141" width="247" x="947" y="498" as="geometry" />
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-42" edge="1" parent="c65eun8Wr9JGDa8dXbud-50" source="c65eun8Wr9JGDa8dXbud-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fillColor=#a20025;strokeColor=#6F0000;" target="c65eun8Wr9JGDa8dXbud-36">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-35" parent="c65eun8Wr9JGDa8dXbud-50" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e51400;fontColor=#ffffff;strokeColor=#B20000;" value="Indulge in pleasure" vertex="1">
+          <mxGeometry height="44" width="96" x="151" y="97" as="geometry" />
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-39" edge="1" parent="c65eun8Wr9JGDa8dXbud-50" source="c65eun8Wr9JGDa8dXbud-36" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fillColor=#a20025;strokeColor=#6F0000;" target="c65eun8Wr9JGDa8dXbud-37">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-36" parent="c65eun8Wr9JGDa8dXbud-50" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#a20025;fontColor=#ffffff;strokeColor=#6F0000;" value="Withdrawals" vertex="1">
+          <mxGeometry height="44" width="96" y="97" as="geometry" />
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-40" edge="1" parent="c65eun8Wr9JGDa8dXbud-50" source="c65eun8Wr9JGDa8dXbud-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fillColor=#a20025;strokeColor=#6F0000;" target="c65eun8Wr9JGDa8dXbud-38">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-37" parent="c65eun8Wr9JGDa8dXbud-50" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e3c800;fontColor=#000000;strokeColor=#B09500;" value="Idea of indulging" vertex="1">
+          <mxGeometry height="44" width="96" as="geometry" />
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-41" edge="1" parent="c65eun8Wr9JGDa8dXbud-50" source="c65eun8Wr9JGDa8dXbud-38" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fillColor=#a20025;strokeColor=#6F0000;" target="c65eun8Wr9JGDa8dXbud-35">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-38" parent="c65eun8Wr9JGDa8dXbud-50" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f0a30a;fontColor=#000000;strokeColor=#BD7000;" value="Ritual begins" vertex="1">
+          <mxGeometry height="44" width="96" x="151" as="geometry" />
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-43" parent="c65eun8Wr9JGDa8dXbud-50" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="Addiction cycle" vertex="1">
+          <mxGeometry height="26" width="109" x="67" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="c65eun8Wr9JGDa8dXbud-51" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="When things get rough,&lt;br&gt;you are increasingly more&amp;nbsp;&lt;br&gt;likely to have ideas of &lt;br&gt;indulging in pleasure.&lt;br&gt;&lt;br&gt;Be careful, notice it, and&lt;br&gt;get out of the addiction cycle&lt;br&gt;as soon as you can!" vertex="1">
+          <mxGeometry height="127" width="194" x="1208" y="498" as="geometry" />
+        </mxCell>
+        <mxCell id="y33aFE67ekV4QQrx48C5-2" edge="1" parent="1" source="y33aFE67ekV4QQrx48C5-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fillColor=#e51400;strokeColor=#B20000;" target="c65eun8Wr9JGDa8dXbud-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="y33aFE67ekV4QQrx48C5-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" value="&lt;font style=&quot;color: rgb(255, 0, 0);&quot;&gt;⚠️ The Addiction cycle &lt;br&gt;always starts from &lt;br&gt;your mind, therefore&lt;br&gt;&lt;u&gt;WATCH OUT FOR IT!&lt;/u&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="70" width="150" x="98" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="y33aFE67ekV4QQrx48C5-3" parent="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontColor=#FF0000;" value="Discomfort is at it&#39;s peak" vertex="1">
+          <mxGeometry height="26" width="167" x="-33" y="496" as="geometry" />
+        </mxCell>
+        <mxCell id="y33aFE67ekV4QQrx48C5-4" edge="1" parent="1" source="y33aFE67ekV4QQrx48C5-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.532;entryDx=0;entryDy=0;entryPerimeter=0;fontColor=#FF0000;fillColor=#e51400;strokeColor=#B20000;" target="y33aFE67ekV4QQrx48C5-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
