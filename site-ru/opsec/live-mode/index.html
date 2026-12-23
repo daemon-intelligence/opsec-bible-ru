@@ -26126,7 +26126,7 @@
 <p>Если вы выполнили руководство <a href="../privacy-on-your-computer-with-linux/index.html">«Как установить Kicksecure в качестве хостовой ОС»</a>, у вас уже есть нужная основа: эта операционная система умеет входить в live-режим из загрузочного меню grub: </p>
 <p><img alt="" src="11.png" /></p>
 <p>Чтобы войти в live-режим, просто перезагружаем компьютер и выбираем следующий пункт загрузки:</p>
-<p><img alt="" src="12.png" /></p>
+<p><img alt="" src="12.ru.svg" /></p>
 <p>Затем, как обычно, вводим парольную фразу, чтобы разблокировать зашифрованный системный диск:</p>
 <p><img alt="" src="../privacy-on-your-computer-with-linux/53.ru.svg" /></p>
 <p>Загрузившись обратно в хостовую ОС, можно выполнить в терминале <strong>lsblk</strong> и убедиться, что вы в live-режиме:</p>
@@ -26161,7 +26161,7 @@ This is test B: the file should remain after rebooting, because it sits on a non
 <p><strong>Проверка пройдена, если после перезагрузки TestA.txt больше нет, а TestB.txt по-прежнему есть, ведь один лежит на системном диске, а другой нет.</strong> Перезагрузим хостовую ОС, чтобы это проверить:</p>
 <div class="highlight"><pre><span></span><code>[user ~]% sudo reboot now
 </code></pre></div>
-<p><img alt="" src="15.png" /> <img alt="" src="../privacy-on-your-computer-with-linux/53.ru.svg" /></p>
+<p><img alt="" src="15.ru.svg" /> <img alt="" src="../privacy-on-your-computer-with-linux/53.ru.svg" /></p>
 <p>Загрузившись, проверяем, действительно ли TestA.txt исчез и остался ли TestB.txt:</p>
 <p><img alt="" src="" /></p>
 <div class="highlight"><pre><span></span><code>[user ~]% cat TestA.txt
@@ -26183,7 +26183,7 @@ This is test B: the file should remain after rebooting, because it sits on a non
 <p>после установки при перезагрузке его можно увидеть в работе:</p>
 <div class="highlight"><pre><span></span><code>[user ~]% sudo reboot now
 </code></pre></div>
-<p><img alt="" src="16.png" /></p>
+<p><img alt="" src="16.ru.svg" /></p>
 <p>Как видите, вывод TTY сообщает, что содержимое оперативной памяти стирается. </p>
 <p>Атаки холодной загрузки (замораживание модулей памяти, чтобы данные сохранились, а затем попытка загрузить ОС лишь из данных в этих модулях) — очень маловероятная атака, которая может случиться, когда противник выламывает вашу дверь, чтобы изъять ваши устройства:</p>
 <p><img alt="" src="../cloud-provider-adversary/7.png" /></p>
@@ -26218,7 +26218,7 @@ vim ~/.config/labwc/rc.xml
 </code></pre></div>
 <p>Теперь просто нажмите правый Control — вы увидите, что скрипт срабатывает как задумано и перезагружает машину.</p>
 <p>Можно даже заблокировать экран (WIN+L) и нажать правый Control — ОС тоже перезагрузится:</p>
-<p><img alt="" src="image-1.png" /></p>
+<p><img alt="" src="image-1.ru.svg" /></p>
 <p>А чтобы для запуска не требовался пароль sudo, добавьте следующую строку <em>в конец</em> файла visudo:</p>
 <div class="highlight"><pre><span></span><code><span class="o">[</span>user<span class="w"> </span>~<span class="o">]</span>%<span class="w"> </span>sudo<span class="w"> </span>visudo
 
@@ -26343,7 +26343,7 @@ vim ~/.config/labwc/rc.xml
   <div class="md-footer-meta md-typeset">
     <div class="md-footer-meta__inner md-grid">
       <div class="md-copyright">
-<div class="md-copyright__highlight">Неофициальный русский перевод <a href="http://opbible7nans45sg33cbyeiwqmlp5fu7lklu6jd6f3mivrjeqadco5yd.onion/">The OPSEC Bible</a> (автор — nihilist и участники проекта, лицензия CC0) выполнен агентством <a href="https://daemon-intelligence.com/ru/">DAEMON Intelligence</a>. Последнее обновление — 19.12.2026.</div>
+<div class="md-copyright__highlight">Неофициальный русский перевод <a href="http://opbible7nans45sg33cbyeiwqmlp5fu7lklu6jd6f3mivrjeqadco5yd.onion/">The OPSEC Bible</a> (автор — nihilist и участники проекта, лицензия CC0) выполнен агентством <a href="https://daemon-intelligence.com/ru/">DAEMON Intelligence</a>. Последнее обновление — 23.12.2026.</div>
     <div class="md-copyright__highlight">
         <a href="https://creativecommons.org/public-domain/cc0">Creative Commons Zero: без сохранения прав</a><br>
         <a href="../legal-disclaimer/index.html">Правовой дисклеймер</a> ⦁

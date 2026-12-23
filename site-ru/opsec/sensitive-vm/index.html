@@ -26210,7 +26210,7 @@
 <h1 id="sensitive-vms-setup-whonix-vms-in-a-veracrypt-hidden-volume">Настройка чувствительных ВМ (ВМ Whonix в скрытом томе VeraCrypt)</h1>
 <div class="highlight"><pre><span></span><code>Кратко: из этой конкретной схемы с чувствительной ВМ можно заниматься чувствительной деятельностью, потому что вы можете отрицать само её существование.
 </code></pre></div>
-<p><img alt="" src="0.png" /></p>
+<p><img alt="" src="0.ru.svg" /></p>
 <p>В этом руководстве разберём, как настроить ВМ Whonix для чувствительного использования. Это значит, что наше <a href="../4-levels-of-opsec/index.html">требование OPSEC</a> таково: <strong>нужно иметь возможность отрицать существование чувствительной ВМ Whonix, если противник когда-нибудь получит доступ к нашему ноутбуку.</strong></p>
 <p>Преимущество этой схемы в том, что она не уничтожает ни компьютер, ни какие-либо чувствительные данные: вы можете продолжать пользоваться ею и после экстренного выключения. </p>
 <p><em>ПРЕДУПРЕЖДЕНИЕ О КОНТЕКСТЕ:</em> эта схема подходит, только <strong>если вас не посадят в тюрьму просто за использование Veracrypt</strong>, и если противник выломает входную дверь, <strong>у вас должно быть хотя бы 5 секунд, прежде чем он увидит экран вашего ноутбука.</strong></p>
@@ -26227,10 +26227,10 @@
 <p>Например, можно взять <a href="https://www.amazon.com/Seagate-BarraCuda-Internal-Drive-3-5-Inch/dp/B07H2RR55Q?th=1">HDD Seagate Barracuda на 2 ТБ</a> — он отлично справится (7200 об/мин, SATA 6 Гбит/с) за разумно небольшую цену.</p>
 <h3 id="protecting-against-network-level-hints-of-the-existence-of-the-sensitive-vms">Защита от сетевых намёков на существование чувствительных ВМ</h3>
 <p>18.08.2025: отдельное спасибо <a href="http://pitchprash4aqilfr7sbmuwve3pnkpylqwxjbj2q5o4szcfeea6d27yd.onion/p/6ffda281#p-20c6116a">Mikoyan Gurevich</a>, который указал на эту деталь, раньше мной упущенную:</p>
-<p><img alt="alt text" src="image-3.png" /></p>
+<p><img alt="alt text" src="image-3.ru.svg" /></p>
 <p>Нужно учесть, что на хостовой ОС Kicksecure по умолчанию установлен демон Tor, который подключается к набору сторожевых узлов tor (например, A, B и C), <strong>но здесь у нас есть ещё и набор ВМ whonix, которых не должно существовать, и они тоже подключаются к своему набору сторожевых узлов tor (например, D, E, F).</strong> </p>
 <p>Поэтому если противник следит за вашим интернет-подключением со стороны провайдера, он может заметить подключения к D, E и F, а это можно использовать как возможное доказательство существования чувствительной ВМ. Мы хотим сделать так, чтобы он не видел и наших подключений к Tor, используя схему (вы -&gt; VPN -&gt; Tor), <strong>то есть добавив VPN (с включёнными DAITA и multihop) на уровне хостовой ОС</strong>:</p>
-<p><img alt="alt text" src="image-5.png" /></p>
+<p><img alt="alt text" src="image-5.ru.svg" /></p>
 <p>С <a href="../get-privacy-from-your-isp-with-a-vpn/index.html">VPN на уровне хостовой ОС</a>, например Mullvad, можно получить многоузловой VPN, чтобы смешаться с другими пользователями VPN и устранить риск корреляции использования tor, который без него был бы возможен. При настройке VPN дважды проверьте, что включены и Multihop, и DAITA, — именно это гарантирует, что:
 1) противник не сможет понять, что через VPN-подключение идёт трафик tor, по времени или форме пакетов (благодаря функции DAITA)
 2) противник не сможет понять, к каким сторожевым узлам tor вы подключаетесь, <strong>даже если попытается следить за VPN-подключением, ведь вы смешиваетесь с множеством других пользователей</strong>.</p>
@@ -26251,7 +26251,7 @@
 </code></pre></div>
 <p><strong>Итого: правильная комбинация для перезагрузки компьютера — сначала правый Alt, чтобы вывести фокус из ВМ QEMU, затем правый CTRL, чтобы запустить скрипт перезагрузки.</strong></p>
 <p>Теперь, когда это сделано, перезагрузим хостовую ОС обратно в live-режим, прежде чем создавать том veracrypt.</p>
-<p><img alt="" src="../live-mode/12.png" /></p>
+<p><img alt="" src="../live-mode/12.ru.svg" /></p>
 <h2 id="preparing-the-non-system-drive"><strong>Подготовка несистемного диска</strong></h2>
 <p>Для этого руководства вам понадобится следующая схема:</p>
 <ul>
@@ -26274,9 +26274,9 @@
 <p>Поэтому <strong>убедитесь, что у вас есть несистемный диск на 500 ГБ (жёсткий диск, НЕ SSD)</strong>, а затем можно создавать том VeraCrypt на весь диск — так же, как мы делали в <a href="../plausible-deniability-with-veracrypt/index.html">этом руководстве</a>:</p>
 <p><img alt="" src="image-4.png" /></p>
 <p><img alt="" src="image-6.png" /></p>
-<p><img alt="" src="image-7.png" /></p>
+<p><img alt="" src="image-7.ru.svg" /></p>
 <p><img alt="" src="image-8.png" /></p>
-<p><img alt="" src="image-9.png" /></p>
+<p><img alt="" src="image-9.ru.svg" /></p>
 <p>Вот важная часть: вы указываете оба пароля. Верхний — пароль A для разблокировки тома-приманки, а пароль B — секретный пароль, который должны знать только вы, <strong>потому что это ключ для разблокировки (и раскрытия) скрытого тома. НИКОГДА ЕГО НЕ ЗАПИСЫВАЙТЕ, ВСЕГДА ДЕРЖИТЕ В ПАМЯТИ!</strong></p>
 <p><img alt="" src="image-10.png" /></p>
 <p><img alt="" src="image-11.png" /></p>
@@ -26284,7 +26284,7 @@
 <p>Теперь, когда том veracrypt создан, можно настраивать и скрытый том, и том-приманку</p>
 <h2 id="installing-the-whonix-vms-inside-the-hidden-volume"><strong>Установка ВМ Whonix в скрытый том</strong></h2>
 <p>Сначала разблокируем скрытый том Veracrypt:</p>
-<p><img alt="" src="image-13.png" /></p>
+<p><img alt="" src="image-13.ru.svg" /></p>
 <p>Как видите, точка монтирования — <strong>/media/veracrypt1</strong>, там мы и будем хранить ВМ whonix. Скачаем свежие ВМ whonix <a href="http://www.dds6qkxpwdeubwucdiaord2xgbbeyds25rbsgr73tbfpqpt4a6vjwsyd.onion/wiki/KVM">отсюда</a>:</p>
 <p><img alt="" src="image-15.png" /></p>
 <p>скачав прямо в скрытый том, распакуйте архив (сам архив может весить всего 3 ГБ, но после распаковки займёт в сумме 200 ГБ). </p>
@@ -26419,7 +26419,7 @@ Domain 'Whonix-Gateway' defined from /media/veracrypt1/Whonix-Gateway.xml
 Domain 'Whonix-Workstation' defined from /media/veracrypt1/Whonix-Workstation.xml
 </code></pre></div>
 <p>Как видите, ВМ whonix успешно подключены:</p>
-<p><img alt="" src="113.png" /></p>
+<p><img alt="" src="113.ru.svg" /></p>
 <p>Если запустить его снова, вы увидите, что он удаляет ВМ: </p>
 <div class="highlight"><pre><span></span><code>[user /media/veracrypt1]% sh script.sh  
 error: Failed to destroy domain 'Whonix-Gateway'
@@ -26441,12 +26441,12 @@ Network Whonix-External has been undefined
 Network Whonix-Internal has been undefined
 </code></pre></div>
 <p>`</p>
-<p><img alt="" src="114.png" /></p>
+<p><img alt="" src="114.ru.svg" /></p>
 <p>Затем запустите скрипт ещё раз, чтобы снова подключить ВМ:</p>
 <div class="highlight"><pre><span></span><code>[user /media/veracrypt1]% sh script.sh
 </code></pre></div>
 <p>И, запустив ВМ, видим, что они работают как задумано:</p>
-<p><img alt="" src="115.png" /></p>
+<p><img alt="" src="115.ru.svg" /></p>
 <p>Внутри этой рабочей станции whonix — единственный контекст, который я считаю подходящим для чувствительного использования, <strong>поэтому не занимайтесь никакой другой долговременной чувствительной деятельностью (то есть не храните где-либо чувствительные данные) вне этой ВМ, иначе вы не сможете сохранить в отношении неё отрицаемость!</strong></p>
 <h2 id="setting-up-the-decoy-volume"><strong>Настройка тома-приманки</strong></h2>
 <!--CODE:12:tr-->
@@ -26468,7 +26468,7 @@ Network Whonix-Internal has been undefined
 </li>
 </ol>
 <p><strong>Помните: это то содержимое, которое вы покажете противнику, если он изымет ваши устройства и заставит ввести пароль.</strong> Поэтому то, что вы в нём храните, обязательно должно выглядеть логичным для хранения в зашифрованном томе.</p>
-<p><img alt="" src="116.png" /></p>
+<p><img alt="" src="116.ru.svg" /></p>
 <p>И, очевидно, файлы-приманки в сумме должны занимать меньше 250 ГБ, иначе вы по пути перезапишете (и уничтожите) скрытый том veracrypt.</p>
 <p>Как мы разбирали ранее, обычное содержимое, которое логично хранить в зашифрованном томе, — что-то вроде контента для взрослых, скачанных фильмов и т. п.:</p>
 <p>Поэтому кладём сюда файлы-приманки, которые противнику было бы логично найти в зашифрованном контейнере:</p>
@@ -26505,7 +26505,7 @@ sudo mount -t exfat -o uid=64055,gid=64055,fmask=0000,dmask=0000 /dev/mapper/ver
 <p><strong>Не забудьте положить в том-приманку ВМ-приманку без чувствительного содержимого, чтобы сохранить отрицаемость существования скрытого тома.</strong></p>
 <h2 id="fine-tuning-the-emergency-reboot-script"><strong>Доводка скрипта экстренной перезагрузки</strong></h2>
 <p>Для этой части снова воспользуемся bash-скриптом экстренной перезагрузки reboot.sh, который мы показывали <a href="../live-mode/index.html">ранее</a>. Перезагрузим хостовую ОС, чтобы отредактировать его вне live-режима, ведь изменение должно сохраниться:</p>
-<p><img alt="" src="../live-mode/15.png" /></p>
+<p><img alt="" src="../live-mode/15.ru.svg" /></p>
 <p><img alt="" src="../logos/de2.png" /></p>
 <p><strong>Напоминание: ещё раз — если вы вне live-режима, как сейчас, НЕ ОТКРЫВАЙТЕ СКРЫТЫЙ ТОМ, иначе оставите на системном диске криминалистические доказательства его существования!</strong></p>
 <div class="highlight"><pre><span></span><code>[user ~]% cat reboot.sh     
@@ -26555,7 +26555,7 @@ killall veracrypt
 sudo reboot now
 </code></pre></div>
 <p>Если у пользователя хостовой ОС задан пароль, как мы настраивали в <a href="../privacy-on-your-computer-with-linux/index.html">руководстве по хостовой ОС</a>, можно либо убрать пароль пользователя так:</p>
-<p><img alt="alt text" src="image.png" /></p>
+<p><img alt="alt text" src="image.ru.svg" /></p>
 <p>ЛИБО просто через visudo задать NOPASSWD для команд, которые мы хотим запускать (и которые обычно требуют пароль sudo), чтобы не вводить пароль sudo при их запуске: </p>
 <div class="highlight"><pre><span></span><code><span class="o">[</span>user<span class="w"> </span>~<span class="o">]</span>%<span class="w"> </span>sudo<span class="w"> </span>visudo
 
@@ -26579,11 +26579,11 @@ user<span class="w">  </span><span class="nv">ALL</span><span class="o">=(</span
 <h2 id="emergency-reboot-scenario"><strong>Сценарий экстренной перезагрузки</strong></h2>
 <p>Как объяснялось выше, вам придётся несколько раз опробовать процедуру экстренной перезагрузки — чтобы убедиться, что она работает, и чтобы привыкнуть к ней, <strong>потому что в настоящей экстренной ситуации вам придётся выполнить её за долю секунды.</strong></p>
 <p>Покажем, как это делается. Сначала создадим контекст — загрузимся в хостовую ОС в live-режиме:</p>
-<p><img alt="" src="../live-mode/12.png" /></p>
+<p><img alt="" src="../live-mode/12.ru.svg" /></p>
 <p><img alt="" src="../logos/de0.png" /></p>
 <p><strong>Напоминание: теперь, когда мы снова в live-режиме, можно опять открыть скрытый том veracrypt!</strong></p>
 <p>Затем откройте скрытый том veracrypt:</p>
-<p><img alt="" src="109.png" /></p>
+<p><img alt="" src="109.ru.svg" /></p>
 <p>и запустите script.sh, чтобы подключить чувствительные ВМ:</p>
 <div class="highlight"><pre><span></span><code>[user /media/veracrypt1]% sh script.sh 
 Network Whonix-External defined from /media/veracrypt1/Whonix-External.xml
@@ -26602,13 +26602,13 @@ Domain 'Whonix-Gateway' defined from /media/veracrypt1/Whonix-Gateway.xml
 
 Domain 'Whonix-Workstation' defined from /media/veracrypt1/Whonix-Workstation.xml
 </code></pre></div>
-<p><img alt="" src="113.png" /></p>
+<p><img alt="" src="113.ru.svg" /></p>
 <p>Теперь, когда чувствительные ВМ появились в virt-manager, открываем их:</p>
-<p><img alt="" src="115.png" /></p>
+<p><img alt="" src="115.ru.svg" /></p>
 <p>Это ваш обычный порядок запуска, когда вы хотите заниматься чувствительной деятельностью. Только из хостовой ОС в live-режиме и только из этой ВМ.</p>
 <p><em>Примечание:</em> если вы ни разу не ошибётесь в opsec, полиция никогда не выломает вашу входную дверь, но никогда не знаешь, когда оступишься в будущем. <strong>Поэтому, когда вы реально рискуете тюремным сроком, всегда будьте готовы к худшему.</strong> Проверяйте себя в случайные моменты каждые несколько дней. А что, если кто-то выламывает вашу дверь прямо сейчас? Успеете ли вы перезагрузить компьютер? Стремитесь к 100% успеха, потому что, когда настанет реальный момент, всё будет зависеть от вашей реакции.</p>
 <p>Итак, вы последние 4 часа занимались в этой ВМ своей обычной чувствительной деятельностью, <strong>и вдруг слышите, как выламывают входную дверь</strong>. Предположим, дверь прямо рядом с вами, как в <a href="https://www.youtube.com/watch?v=jEhprcgv3Pg">этом видео</a>: у вас всего 5 секунд, чтобы правильно среагировать и нажать правый ctrl и успеть выключить чувствительную ВМ.</p>
-<p><img alt="" src="119.png" /></p>
+<p><img alt="" src="119.ru.svg" /></p>
 <p>Итак, вашу дверь выламывают, и до истечения 5 секунд вы успеваете правильно <strong>нажать правый ALT, чтобы вывести фокус из чувствительной ВМ, а затем правый control, чтобы запустить скрипт reboot.sh</strong>.</p>
 <p>После нажатия монитор сразу гаснет, и пока противник прижимает вас к полу, скрипт автоматически размонтирует том veracrypt и перезагружает компьютер, как задумано.</p>
 <p>Если противник достаточно опытен, он попытается вскрыть ПК и полить модули памяти жидким азотом, чтобы заморозить содержимое памяти, но к тому моменту, если вы успели нажать клавишу экстренной перезагрузки, содержимого оперативной памяти давно уже не будет. </p>
@@ -26755,7 +26755,7 @@ Domain 'Whonix-Workstation' defined from /media/veracrypt1/Whonix-Workstation.xm
   <div class="md-footer-meta md-typeset">
     <div class="md-footer-meta__inner md-grid">
       <div class="md-copyright">
-<div class="md-copyright__highlight">Неофициальный русский перевод <a href="http://opbible7nans45sg33cbyeiwqmlp5fu7lklu6jd6f3mivrjeqadco5yd.onion/">The OPSEC Bible</a> (автор — nihilist и участники проекта, лицензия CC0) выполнен агентством <a href="https://daemon-intelligence.com/ru/">DAEMON Intelligence</a>. Последнее обновление — 19.12.2026.</div>
+<div class="md-copyright__highlight">Неофициальный русский перевод <a href="http://opbible7nans45sg33cbyeiwqmlp5fu7lklu6jd6f3mivrjeqadco5yd.onion/">The OPSEC Bible</a> (автор — nihilist и участники проекта, лицензия CC0) выполнен агентством <a href="https://daemon-intelligence.com/ru/">DAEMON Intelligence</a>. Последнее обновление — 23.12.2026.</div>
     <div class="md-copyright__highlight">
         <a href="https://creativecommons.org/public-domain/cc0">Creative Commons Zero: без сохранения прав</a><br>
         <a href="../legal-disclaimer/index.html">Правовой дисклеймер</a> ⦁

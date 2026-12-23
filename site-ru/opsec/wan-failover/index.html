@@ -26126,11 +26126,11 @@
 <h2 id="why-use-a-redundant-internet-connection">Зачем нужно резервное подключение к интернету?</h2>
 <p>Контекст: вы держите <strong>чувствительный</strong> сервис .onion на <strong>своём домашнем сервере</strong>.</p>
 <p>Если противник может отключить вам интернет, ваш сервис .onion упадёт, а поскольку сервер стоит у вас дома, → вы <strong>потеряли</strong> отрицаемость.</p>
-<p><img alt="" src="0.png" /></p>
+<p><img alt="" src="0.ru.svg" /></p>
 <p>Причём им <strong>не обязательно</strong> действовать <strong>активно</strong>: они могут <strong>пассивно</strong> заметить, когда ваш сервис падает из-за сбоя. Узнать о сбое у провайдера можно разными способами, наблюдая за объёмами трафика всех провайдеров мира.</p>
-<p><img alt="" src="1.png" /></p>
+<p><img alt="" src="1.ru.svg" /></p>
 <p>А если у вас несколько подключений к интернету и основное отключают, домашний сервер <strong>может незаметно переключиться</strong> на резервное, и ваш сервис останется в сети!</p>
-<p><img alt="" src="2.png" /></p>
+<p><img alt="" src="2.ru.svg" /></p>
 <h2 id="how-can-you-solve-this-attack-vector"><strong>Как закрыть этот вектор атаки?</strong></h2>
 <p>Можно использовать <strong>резервное</strong> подключение (мобильный телефон в режиме USB-модема) и скриптом менять <strong>маршрут по умолчанию</strong> (он определяет активное подключение), когда основное подключение не работает.</p>
 <h2 id="acquiring-a-backup-connection">Получаем резервное подключение</h2>
@@ -26138,10 +26138,10 @@
 <h2 id="enabling-usb-tethering-mode">Включаем режим USB-модема</h2>
 <p>Сначала подключите домашний сервер к телефону USB-кабелем <strong>для передачи данных</strong>, затем нажмите на телефоне эти кнопки.</p>
 <p><strong>ПРИМЕЧАНИЕ</strong>: включать режим USB-модема нужно из <strong>профиля владельца</strong>.</p>
-<p><img alt="" src="3.png" /></p>
-<p><img alt="" src="4.png" /></p>
-<p><img alt="" src="5.png" /></p>
-<p><img alt="" src="6.png" /></p>
+<p><img alt="" src="3.ru.svg" /></p>
+<p><img alt="" src="4.ru.svg" /></p>
+<p><img alt="" src="5.ru.svg" /></p>
+<p><img alt="" src="6.ru.svg" /></p>
 <h2 id="checking-if-usb-tethering-works">Проверяем, работает ли USB-модем</h2>
 <p>Теперь войдите на домашний сервер как <strong><code>root</code></strong> и выполните <code>lsusb -t | grep cdc_ncm</code></p>
 <div class="highlight"><pre><span></span><code>[root@home-server ~]# lsusb -t | grep cdc_ncm
@@ -26393,7 +26393,7 @@ EOF
   <div class="md-footer-meta md-typeset">
     <div class="md-footer-meta__inner md-grid">
       <div class="md-copyright">
-<div class="md-copyright__highlight">Неофициальный русский перевод <a href="http://opbible7nans45sg33cbyeiwqmlp5fu7lklu6jd6f3mivrjeqadco5yd.onion/">The OPSEC Bible</a> (автор — nihilist и участники проекта, лицензия CC0) выполнен агентством <a href="https://daemon-intelligence.com/ru/">DAEMON Intelligence</a>. Последнее обновление — 19.12.2026.</div>
+<div class="md-copyright__highlight">Неофициальный русский перевод <a href="http://opbible7nans45sg33cbyeiwqmlp5fu7lklu6jd6f3mivrjeqadco5yd.onion/">The OPSEC Bible</a> (автор — nihilist и участники проекта, лицензия CC0) выполнен агентством <a href="https://daemon-intelligence.com/ru/">DAEMON Intelligence</a>. Последнее обновление — 23.12.2026.</div>
     <div class="md-copyright__highlight">
         <a href="https://creativecommons.org/public-domain/cc0">Creative Commons Zero: без сохранения прав</a><br>
         <a href="../legal-disclaimer/index.html">Правовой дисклеймер</a> ⦁

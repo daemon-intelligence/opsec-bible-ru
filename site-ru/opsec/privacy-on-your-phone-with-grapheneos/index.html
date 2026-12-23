@@ -26088,7 +26088,7 @@ Total Installed Size:  22.07 MiB
 :: Proceed with installation? [Y/n] y
 </code></pre></div>
 <p>Теперь на телефоне нужно включить параметры разработчика, чтобы можно было включить опцию «Заводская разблокировка» (OEM Unlocking):</p>
-<p><img alt="" src="3.png" /> <img alt="" src="4.png" /> <img alt="" src="5.png" /> <img alt="" src="6.png" /> <img alt="" src="7.png" /></p>
+<p><img alt="" src="3.png" /> <img alt="" src="4.ru.svg" /> <img alt="" src="5.png" /> <img alt="" src="6.ru.svg" /> <img alt="" src="7.ru.svg" /></p>
 <p>Затем перезагрузите телефон, удерживая кнопку питания и кнопку уменьшения громкости, чтобы войти в режим fastboot:</p>
 <p><img alt="" src="8.png" /></p>
 <p>Затем подключите устройство к компьютеру по USB:</p>
@@ -26114,7 +26114,7 @@ nowhere# fastboot flashing unlock
 OKAY [  0.043s]
 Finished. Total time: 0.043s
 </code></pre></div>
-<p><img alt="" src="9.png" /> <img alt="" src="10.ru.svg" /> <img alt="" src="11.png" /></p>
+<p><img alt="" src="9.ru.svg" /> <img alt="" src="10.ru.svg" /> <img alt="" src="11.ru.svg" /></p>
 <p>Дальше, поскольку у меня Google Pixel 6, мне нужно скачать соответствующий образ GrapheneOS</p>
 <p><img alt="" src="2.png" /></p>
 <div class="highlight"><pre><span></span><code>nowhere# mv /home/nihilist/Downloads/oriole-factory-2024070201.zip .
@@ -26197,7 +26197,7 @@ Rebooting into bootloader                          OKAY [  0.000s]
 Finished. Total time: 0.150s
 nowhere#
 </code></pre></div>
-<p><img alt="" src="12.png" /> <img alt="" src="13.png" /> <img alt="" src="14.png" /></p>
+<p><img alt="" src="12.ru.svg" /> <img alt="" src="13.ru.svg" /> <img alt="" src="14.ru.svg" /></p>
 <p>затем блокируем загрузчик:</p>
 <div class="highlight"><pre><span></span><code>nowhere# fastboot devices
 SN   fastboot
@@ -26206,7 +26206,7 @@ nowhere# fastboot flashing lock
 OKAY [  0.276s]
 Finished. Total time: 0.276s
 </code></pre></div>
-<p><img alt="" src="15.png" /> <img alt="" src="16.png" /> <img alt="" src="17.png" /> <img alt="" src="18.png" /> <img alt="" src="19.png" /> <img alt="" src="20.png" /> <img alt="" src="21.png" /></p>
+<p><img alt="" src="15.png" /> <img alt="" src="16.ru.svg" /> <img alt="" src="17.png" /> <img alt="" src="18.png" /> <img alt="" src="19.png" /> <img alt="" src="20.png" /> <img alt="" src="21.png" /></p>
 <p>Вот и всё! Мы прошили GrapheneOS на телефон Pixel.</p>
 <h2 id="setting-up-multiple-profiles-for-public-and-for-private-use"><strong>Настройка нескольких профилей (для публичного и приватного использования)</strong></h2>
 <p>Как мы видели <a href="../internet-segmentation/index.html">ранее</a>, отделять публичное использование от приватного — всегда хорошая практика OPSEC. Это можно сделать и на телефоне: в данном случае мы создадим отдельный профиль для публичного использования, а основной оставим для приватного.</p>
@@ -26214,9 +26214,9 @@ Finished. Total time: 0.276s
 <p>Теперь закрытые приложения можно держать в профиле для публичного использования, а свободные (FOSS) — в основном профиле для приватного использования. </p>
 <h2 id="setting-up-package-managers"><strong>Настройка менеджеров пакетов</strong></h2>
 <p>Теперь в профиле для приватного использования устанавливаем F-Droid, чтобы ставить через него свободные приложения</p>
-<p><img alt="" src="25.png" /> <img alt="" src="32.png" /> <img alt="" src="33.png" /> <img alt="" src="34.png" /></p>
+<p><img alt="" src="25.ru.svg" /> <img alt="" src="32.png" /> <img alt="" src="33.png" /> <img alt="" src="34.png" /></p>
 <p>А в профиле для публичного использования можно настроить Aurora Store, чтобы ставить закрытые приложения, вот так:</p>
-<p><img alt="" src="41.png" /> <img alt="" src="42.png" /> <img alt="" src="26.png" /> <img alt="" src="27.png" /> <img alt="" src="28.png" /> <img alt="" src="29.ru.svg" /> <img alt="" src="31.png" /></p>
+<p><img alt="" src="41.ru.svg" /> <img alt="" src="42.ru.svg" /> <img alt="" src="26.png" /> <img alt="" src="27.png" /> <img alt="" src="28.png" /> <img alt="" src="29.ru.svg" /> <img alt="" src="31.png" /></p>
 <p>Дальше все несвободные приложения можно устанавливать в профиле для публичного использования.</p>
 
 <p style="opacity:.75;font-size:.85em"><em>Перевод на русский язык — агентство <a href="https://daemon-intelligence.com/ru/">DAEMON Intelligence</a>. <a href="http://opbible7nans45sg33cbyeiwqmlp5fu7lklu6jd6f3mivrjeqadco5yd.onion/opsec/privacy-on-your-phone-with-grapheneos/index.html">Оригинал статьи</a>. При расхождениях верна английская версия.</em></p>
@@ -26329,7 +26329,7 @@ Finished. Total time: 0.276s
   <div class="md-footer-meta md-typeset">
     <div class="md-footer-meta__inner md-grid">
       <div class="md-copyright">
-<div class="md-copyright__highlight">Неофициальный русский перевод <a href="http://opbible7nans45sg33cbyeiwqmlp5fu7lklu6jd6f3mivrjeqadco5yd.onion/">The OPSEC Bible</a> (автор — nihilist и участники проекта, лицензия CC0) выполнен агентством <a href="https://daemon-intelligence.com/ru/">DAEMON Intelligence</a>. Последнее обновление — 19.12.2026.</div>
+<div class="md-copyright__highlight">Неофициальный русский перевод <a href="http://opbible7nans45sg33cbyeiwqmlp5fu7lklu6jd6f3mivrjeqadco5yd.onion/">The OPSEC Bible</a> (автор — nihilist и участники проекта, лицензия CC0) выполнен агентством <a href="https://daemon-intelligence.com/ru/">DAEMON Intelligence</a>. Последнее обновление — 23.12.2026.</div>
     <div class="md-copyright__highlight">
         <a href="https://creativecommons.org/public-domain/cc0">Creative Commons Zero: без сохранения прав</a><br>
         <a href="../legal-disclaimer/index.html">Правовой дисклеймер</a> ⦁

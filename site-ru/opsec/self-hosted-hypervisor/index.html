@@ -26177,7 +26177,7 @@ Last<span class="w"> </span>login:<span class="w"> </span>Fri<span class="w"> </
 <span class="o">[</span>user<span class="w"> </span>~<span class="o">]</span>%:~$<span class="w"> </span>sudo<span class="w"> </span>chown<span class="w"> </span>user:libvirt<span class="w"> </span>-R<span class="w"> </span>ISOs
 </code></pre></div>
 <p>После этого можно подключиться по RDP, открыть virt-manager и управлять ВМ прямо из графической среды</p>
-<p><img alt="alt text" src="image-1.png" /></p>
+<p><img alt="alt text" src="image-1.ru.svg" /></p>
 <h2 id="setting-up-the-cockpit-web-interface-to-manage-the-hypervisor-remotely">Настройка веб-интерфейса cockpit для удалённого управления гипервизором</h2>
 <div class="highlight"><pre><span></span><code><span class="o">[</span><span class="w"> </span>Wonderland<span class="w"> </span><span class="o">]</span><span class="w"> </span><span class="o">[</span><span class="w"> </span>/dev/pts/8<span class="w"> </span><span class="o">]</span><span class="w"> </span><span class="o">[</span>~<span class="o">]</span>
 →<span class="w"> </span>sudo<span class="w"> </span>-i
@@ -26213,10 +26213,10 @@ May<span class="w"> </span><span class="m">31</span><span class="w"> </span><spa
 May<span class="w"> </span><span class="m">31</span><span class="w"> </span><span class="m">14</span>:13:33<span class="w"> </span>wonderland<span class="w"> </span>systemd<span class="o">[</span><span class="m">1</span><span class="o">]</span>:<span class="w"> </span>Started<span class="w"> </span>cockpit.service<span class="w"> </span>-<span class="w"> </span>Cockpit<span class="w"> </span>Web<span class="w"> </span>Service.
 </code></pre></div>
 <p>Теперь, когда cockpit установлен и включён через systemd, он доступен на порту 9090:</p>
-<p><img alt="alt text" src="image-2.png" /></p>
+<p><img alt="alt text" src="image-2.ru.svg" /></p>
 <p>Здесь просто нажмите «принять риск и продолжить», поскольку сервис cockpit защищён самоподписанным сертификатом:</p>
 <p><img alt="alt text" src="image-3.png" /></p>
-<p><img alt="alt text" src="image-4.png" /></p>
+<p><img alt="alt text" src="image-4.ru.svg" /></p>
 <h2 id="setting-up-a-private-vm-using-cockpit">Создание приватной ВМ через cockpit</h2>
 <p>Прежде чем продолжить, нужно убедиться, что для каталогов VMs и ISOs созданы пулы хранения, иначе мы не сможем брать оттуда ISO и хранить там наши ВМ:</p>
 <p><img alt="alt text" src="image-6.png" /></p>
@@ -26241,9 +26241,9 @@ Saving<span class="w"> </span>to:<span class="w"> </span><span class="s1">'Kicks
 <p><img alt="alt text" src="image-21.png" /></p>
 <p><img alt="alt text" src="image-29.png" /></p>
 <p><img alt="alt text" src="image-23.png" /></p>
-<p><img alt="alt text" src="image-24.png" /></p>
+<p><img alt="alt text" src="image-24.ru.svg" /></p>
 <p>Теперь, когда и пулы хранения, и сеть созданы, нажимаем «Create VM», чтобы создать ВМ с Kicksecure:</p>
-<p><img alt="alt text" src="image-5.png" /></p>
+<p><img alt="alt text" src="image-5.ru.svg" /></p>
 <p><img alt="alt text" src="image-8.png" /></p>
 <p>После создания нужно отредактировать сетевой интерфейс, чтобы он соответствовал существующей сети:</p>
 <p><img alt="alt text" src="image-9.png" /></p>
@@ -26252,7 +26252,7 @@ Saving<span class="w"> </span>to:<span class="w"> </span><span class="s1">'Kicks
 <p>Когда ВМ запустится, можно начать обычную установку kicksecure, выбрав пункт загрузки «SYSMAINT Session»:</p>
 <p><img alt="alt text" src="image-12.png" /></p>
 <p><img alt="alt text" src="image-13.png" /></p>
-<p><img alt="alt text" src="image-14.png" /></p>
+<p><img alt="alt text" src="image-14.ru.svg" /></p>
 <p>Затем дайте установщику завершить работу и перезагрузитесь в установленную гостевую ОС kicksecure, выбрав пункт загрузки для удаления разделения user-sysmaint:</p>
 <p><img alt="alt text" src="image-15.png" /></p>
 <p><img alt="alt text" src="image-16.png" /></p>
@@ -26264,11 +26264,11 @@ Saving<span class="w"> </span>to:<span class="w"> </span><span class="s1">'Kicks
 <p><img alt="alt text" src="image-19.png" /></p>
 <h2 id="reserving-the-private-vms-ip-to-make-sure-it-remains-the-same">Резервирование IP приватной ВМ, чтобы он не менялся</h2>
 <p>После этого, как видите, у ВМ такой локальный IP:
-<img alt="alt text" src="image-25.png" /></p>
+<img alt="alt text" src="image-25.ru.svg" /></p>
 <p>Чтобы этот IP оставался закреплённым за MAC-адресом этой ВМ (52:54:00:2b:3b:cc), резервируем его в разделе виртуальных сетей:</p>
 <p><img alt="alt text" src="image-26.png" /></p>
 <p><img alt="alt text" src="image-27.png" /></p>
-<p><img alt="alt text" src="image-28.png" /></p>
+<p><img alt="alt text" src="image-28.ru.svg" /></p>
 <h2 id="setting-up-remote-access-on-the-private-vm-ssh">Настройка удалённого доступа к приватной ВМ (SSH)</h2>
 <p>Если вы, как и я, хотите сохранить доступ к ВМ через командную строку, нужно настроить доступ по SSH так же, как мы делали для хостовой ОС <a href="../home-server/index.html">ранее</a>:</p>
 <div class="highlight"><pre><span></span><code>sudo<span class="w"> </span>apt<span class="w"> </span>update<span class="w"> </span>-y<span class="w"> </span><span class="p">;</span><span class="w"> </span>sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>openssh-server<span class="w"> </span>-y<span class="w"> </span>
@@ -26493,7 +26493,7 @@ nginx:<span class="w"> </span>configuration<span class="w"> </span>file<span cla
   <div class="md-footer-meta md-typeset">
     <div class="md-footer-meta__inner md-grid">
       <div class="md-copyright">
-<div class="md-copyright__highlight">Неофициальный русский перевод <a href="http://opbible7nans45sg33cbyeiwqmlp5fu7lklu6jd6f3mivrjeqadco5yd.onion/">The OPSEC Bible</a> (автор — nihilist и участники проекта, лицензия CC0) выполнен агентством <a href="https://daemon-intelligence.com/ru/">DAEMON Intelligence</a>. Последнее обновление — 19.12.2026.</div>
+<div class="md-copyright__highlight">Неофициальный русский перевод <a href="http://opbible7nans45sg33cbyeiwqmlp5fu7lklu6jd6f3mivrjeqadco5yd.onion/">The OPSEC Bible</a> (автор — nihilist и участники проекта, лицензия CC0) выполнен агентством <a href="https://daemon-intelligence.com/ru/">DAEMON Intelligence</a>. Последнее обновление — 23.12.2026.</div>
     <div class="md-copyright__highlight">
         <a href="https://creativecommons.org/public-domain/cc0">Creative Commons Zero: без сохранения прав</a><br>
         <a href="../legal-disclaimer/index.html">Правовой дисклеймер</a> ⦁
